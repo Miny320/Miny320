@@ -2,14 +2,10 @@
   "login": "Miny320",
   "createdAt": "2017-05-21T21:27:13Z",
   "publicRepos": 67,
-  "followers": 63,
+  "followers": 62,
   "contributions": {
-    "total": 903,
+    "total": 904,
     "weeks": [
-      {
-        "start": "2025-11-16",
-        "count": 7
-      },
       {
         "start": "2025-11-23",
         "count": 0
@@ -216,7 +212,11 @@
       },
       {
         "start": "2026-11-15",
-        "count": 17
+        "count": 18
+      },
+      {
+        "start": "2026-11-22",
+        "count": 0
       }
     ]
   },
