@@ -4,12 +4,8 @@
   "publicRepos": 67,
   "followers": 61,
   "contributions": {
-    "total": 907,
+    "total": 909,
     "weeks": [
-      {
-        "start": "2025-11-23",
-        "count": 0
-      },
       {
         "start": "2025-11-30",
         "count": 0
@@ -217,6 +213,10 @@
       {
         "start": "2026-11-22",
         "count": 10
+      },
+      {
+        "start": "2026-11-29",
+        "count": 2
       }
     ]
   },
