@@ -4,7 +4,7 @@
   "publicRepos": 67,
   "followers": 60,
   "contributions": {
-    "total": 910,
+    "total": 911,
     "weeks": [
       {
         "start": "2025-11-30",
@@ -216,7 +216,7 @@
       },
       {
         "start": "2026-11-29",
-        "count": 3
+        "count": 4
       }
     ]
   },
@@ -285,6 +285,11 @@
   "countedRepos": 67,
   "recent": [
     {
+      "name": "claw-machine-demo",
+      "language": "HTML",
+      "pushedAt": "2026-12-01"
+    },
+    {
       "name": "neve-private-sale",
       "language": "Liquid",
       "pushedAt": "2026-11-11"
@@ -298,11 +303,6 @@
       "name": "guardian-care",
       "language": "TypeScript",
       "pushedAt": "2026-11-09"
-    },
-    {
-      "name": "claw-machine-demo",
-      "language": "HTML",
-      "pushedAt": "2026-11-03"
     },
     {
       "name": "guardian-care-website",
