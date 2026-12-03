@@ -4,7 +4,7 @@
   "publicRepos": 67,
   "followers": 60,
   "contributions": {
-    "total": 911,
+    "total": 925,
     "weeks": [
       {
         "start": "2025-11-30",
@@ -216,7 +216,7 @@
       },
       {
         "start": "2026-11-29",
-        "count": 4
+        "count": 18
       }
     ]
   },
@@ -287,7 +287,7 @@
     {
       "name": "claw-machine-demo",
       "language": "HTML",
-      "pushedAt": "2026-12-01"
+      "pushedAt": "2026-12-02"
     },
     {
       "name": "neve-private-sale",
